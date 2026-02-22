@@ -1,0 +1,31 @@
+uav-project/
+  README.md
+  CHANGELOG.md
+  LICENSE
+  /report/                 <- Overleaf LaTeX project (synced)
+    main.tex
+    sections/
+    figures/
+    tables/
+    refs.bib
+  /cad/
+    exports/               <- STEP/STL/PDF drawings
+    source/                <- NX files (or link if too big)
+  /electronics/
+    wiring-diagram.png
+    pinout.md
+    bom.csv
+  /firmware/
+    config/
+    tuning-notes.md
+    code/                  <- if you write any scripts
+  /tests/
+    test-matrix.csv
+    logs/                  <- blackbox logs / csv
+    plots/                 <- generated plots
+    videos.md              <- links to demo videos
+  /media/
+    hero-photo.jpg
+    build-photos/
+  /docs/
+    one-page-brief.pdf
